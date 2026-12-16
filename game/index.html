@@ -1,14 +1,31 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="theme-color" content="#0E2A38">
-  <title>Nusantara Games Island</title>
-  <link rel="stylesheet" href="styles/theme.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Nusantara Slot</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="app"></div>
-  <script type="module" src="main.js"></script>
+<section id="lobby">
+  <h1>NUSANTARA<span>SLOT</span></h1>
+  <div class="coins">🪙 ∞</div>
+  <div id="themes"></div>
+  <p class="note">Koin virtual, hanya untuk hiburan</p>
+</section>
+<section id="game" hidden>
+  <header><button id="back" aria-label="Kembali">‹</button><b id="title"></b>
+    <button id="info" aria-label="Info">i</button><button id="mute" aria-label="Suara">🔊</button></header>
+  <div class="coins">🪙 ∞</div>
+  <div id="free" hidden></div>
+  <div id="machine"><div id="reels"></div></div>
+  <div id="win">Tekan PUTAR</div>
+  <div class="bet"><button id="minus">−</button><div><small>TARUHAN</small><b id="bet"></b></div><button id="plus">+</button></div>
+  <div class="controls"><button id="turbo">⚡<small>Turbo</small></button><button id="spin">PUTAR</button><button id="auto">⟳<small>Auto</small></button></div>
+</section>
+<div id="big" hidden><div><h2></h2><b></b><small>Ketuk untuk lanjut</small></div></div>
+<div id="paytable" hidden><div></div></div>
+<canvas id="fx"></canvas>
+<script type="module" src="main.js"></script>
 </body>
 </html>

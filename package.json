@@ -1,7 +1,7 @@
 {
   "name": "nusantara-games-island",
   "version": "1.0.0",
-  "description": "Clean-room HTML5 & Capacitor Android replica of Higgs Games Island with 69 playable mini-games",
+  "description": "Game slot offline dengan koin virtual",
   "type": "module",
   "scripts": {
     "test": "node --test game/tests/*.test.js",

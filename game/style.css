@@ -1,0 +1,51 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;user-select:none}
+[hidden]{display:none!important}
+body{font-family:system-ui,sans-serif;color:#fff;background:#0b0618;height:100dvh;overflow:hidden}
+section{height:100dvh;display:flex;flex-direction:column;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom));background-size:cover;background-position:center}
+#lobby{background:radial-gradient(circle at 50% 10%,#6a2bb8,#0b0618 75%);overflow-y:auto}
+h1{font-size:34px;letter-spacing:3px;text-align:center;color:#ffd84d;text-shadow:0 3px 0 #9a5200,0 0 24px #ffb300;margin:18px 0 12px}
+h1 span{display:block;font-size:52px}
+.coins{background:#000a;border:2px solid #ffc629;border-radius:99px;padding:6px 26px;font-weight:800;font-size:20px}
+#themes{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:460px;margin-top:22px}
+.theme{border:3px solid #ffc629;border-radius:20px;padding:14px 8px;color:#fff;font-weight:800;font-size:16px;background-size:cover;box-shadow:0 8px 20px #000a;transition:transform .15s}
+.theme:active{transform:scale(.95)}
+.theme img{width:82%;display:block;margin:0 auto 8px;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px) rotate(3deg)}}
+.note{font-size:12px;opacity:.6;margin-top:18px}
+#game{justify-content:space-between}
+header{display:flex;align-items:center;gap:8px;width:100%;max-width:520px}
+header b{flex:1;text-align:center;font-size:21px;color:#ffe27a;text-shadow:0 2px 0 #000}
+button{cursor:pointer;font:inherit}
+header button,.bet button{width:42px;height:42px;border-radius:50%;border:2px solid #ffc629;background:#000a;color:#fff;font-size:22px}
+#free{background:#d00;border:2px solid #ffc629;border-radius:99px;padding:5px 18px;font-weight:800;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+#machine{width:min(100%,520px,62dvh);padding:9px;border-radius:22px;background:linear-gradient(#fff2a0,#e9a400 35%,#8a4b00);box-shadow:0 0 34px #ffb30088,0 12px 30px #000c}
+#reels{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;background:#0009;border-radius:15px;padding:4px;background-color:#120818}
+.reel{position:relative;overflow:hidden;aspect-ratio:1/3}
+.strip{position:absolute;left:0;top:0;width:100%;will-change:transform}
+.strip img{display:block;width:100%;aspect-ratio:1;padding:2px}
+.reel.spinning .strip img{filter:blur(1.5px)}
+.strip img.hit{animation:hit .7s infinite;position:relative}
+@keyframes hit{50%{transform:scale(1.12) rotate(-3deg);filter:brightness(1.45) drop-shadow(0 0 7px #fff200)}}
+#reels.haswin .strip img:not(.hit){filter:brightness(.42)}
+#win{min-height:38px;font-size:25px;font-weight:900;color:#ffe27a;text-shadow:0 2px 0 #000,0 0 14px #ff9d00}
+.bet{display:flex;align-items:center;gap:14px}
+.bet div{min-width:150px;text-align:center;background:#000a;border-radius:14px;padding:5px}
+.bet small{display:block;font-size:10px;letter-spacing:2px;opacity:.7}
+.bet b{font-size:19px}
+.controls{display:flex;align-items:center;gap:22px}
+.controls button{border-radius:50%;border:3px solid #ffc629;color:#fff;background:#000a;width:66px;height:66px;font-size:24px}
+.controls small{display:block;font-size:10px}
+.controls button.on{background:#0a8f3c}
+#spin{width:122px!important;height:122px!important;font-size:25px!important;font-weight:900;background:radial-gradient(circle at 35% 25%,#ff6b5e,#c30000 60%,#650000)!important;box-shadow:0 7px 0 #4a0000,0 0 26px #ff3b2f99;transition:transform .1s}
+#spin:active{transform:translateY(5px)}
+#spin:disabled{filter:saturate(.45)}
+#big,#paytable{position:fixed;inset:0;z-index:5;background:#000b;display:grid;place-items:center;text-align:center;padding:20px}
+#big h2{font-size:52px;color:#ffe600;text-shadow:0 5px 0 #c00,0 0 30px #ff9d00;animation:pop .6s both,pulse 1s .6s infinite}
+#big b{display:block;font-size:34px;margin:12px}
+#big small{opacity:.7}
+@keyframes pop{from{transform:scale(0) rotate(-25deg)}}
+#paytable>div{background:#1b0d33;border:3px solid #ffc629;border-radius:20px;padding:16px;width:min(100%,390px);max-height:90dvh;overflow-y:auto}
+.row{display:flex;align-items:center;gap:12px;text-align:left;margin:8px 0;font-size:14px}
+.row img{width:54px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:6}
