@@ -1,0 +1,43 @@
+feature,area,priority,original,clone,notes
+Splash & Loading Screen,Core System,must,yes,yes,S01 inisialisasi aset & save lokal
+Local Account & Profile System,Core System,must,yes,yes,S02 & S07 username/avatar/level/XP/stats
+Virtual Currency Wallet (Koin & H-Koin),Core System,must,yes,yes,Saldo terpisah + log transaksi + anti-duplikasi
+Main Lobby & Category Navigation,Main Lobby,must,yes,yes,S03 Domino/Kartu/Santai/Slot + pencarian
+Game Room Selector & Tutorial,Navigation,must,yes,yes,S04 tier kamar + panduan aturan
+Match Result & Replay Flow,Navigation,must,yes,yes,S06 menang/kalah/XP/main lagi/ke lobi
+Daily Bonus & Missions,Reward System,must,yes,yes,S09 klaim harian 7 hari & misi
+VIP System & Perks,Metagame,should,yes,yes,S10 level VIP & statistik bulanan
+Decorations & Emoticons,Metagame,should,yes,yes,S08 bingkai avatar & emoticon in-game
+H Pass & Tournament Mode,Metagame,should,yes,yes,S11 progres musiman & turnamen lokal
+Shop (Simulation Only),Economy,should,yes,yes,S08 pembelian item virtual non-uang-asli
+Leaderboard (Local/Simulated),Social,could,yes,yes,S12 papan peringkat lokal & AI
+Inbox & Notifications,Social,should,yes,yes,S13 kotak masuk hadiah
+Settings & Audio/Graphics Control,Settings,must,yes,yes,S14 BGM/SFX/kualitas/bahasa ID-EN
+Domino Gaple (Kamar Biasa & Bet),Mini-Game: Domino,must,yes,yes,28 kartu domino 4 pemain + AI
+Domino QiuQiu & Bonus QiuQiu,Mini-Game: Domino,must,yes,yes,4 kartu 2 pasang + spesial combo
+Kamar 5 Kartu & Bandar QQ,Mini-Game: Domino,must,yes,yes,Varian domino 5 kartu & mode bandar
+Remi (Klasik / Pro / Poin / Crazy),Mini-Game: Kartu,must,yes,yes,4 varian Remi 52 kartu
+Cangkulan,Mini-Game: Kartu,must,yes,yes,Kartu tradisional cocok suit & cangkul
+Capsa Susun,Mini-Game: Kartu,must,yes,yes,13 kartu 3-5-5 + kalkulasi poin
+Capsa Banting (Big 2),Mini-Game: Kartu,must,yes,yes,13 kartu buang kombinasi poker
+Samgong,Mini-Game: Kartu,must,yes,yes,3 kartu target nilai 30
+Gin Rummy,Mini-Game: Kartu,must,yes,yes,Meld & deadwood knock/gin
+Texas Hold'em (5 Varian),Mini-Game: Kartu,must,yes,yes,Klasik/New/Bonus/6+ Short/Crazy
+Video Poker & Caribbean Stud,Mini-Game: Kartu,should,yes,yes,Solo paytable & vs dealer
+Leng & Kartu Setan,Mini-Game: Kartu,could,yes,yes,Leng terverifikasi; Kartu Setan unconfirmed v2.87
+Ludo (Klasik / Quick / Lite),Mini-Game: Santai,must,yes,yes,Papan dadu 4 pemain + mode cepat
+Wood,Mini-Game: Santai,must,yes,yes,Puzzle blok kayu grid 9x9
+Susun Kata,Mini-Game: Santai,must,yes,yes,Puzzle kata bahasa Indonesia
+Jagoan Ayam,Mini-Game: Santai,should,yes,yes,Duel taktis timing ayam
+Ular Tangga,Mini-Game: Santai,must,yes,yes,Papan 1-100 ular & tangga
+Congklak,Mini-Game: Santai,must,yes,yes,Tradisional 2x7 lubang + lumbung
+Surakarta,Mini-Game: Santai,should,yes,yes,Strategi papan Jawa 6x6 busur sudut
+SOS,Mini-Game: Santai,must,yes,yes,Strategi grid S-O-S
+8 Ball & 9 Ball Billiard,Mini-Game: Santai,must,yes,yes,Fisika 2D biliar & pantulan
+Karambol,Mini-Game: Santai,must,yes,yes,Fisika 2D sentil koin & lubang sudut
+Kapal Perang,Mini-Game: Santai,should,yes,yes,Battleship grid 10x10
+Wild Chess,Mini-Game: Santai,should,yes,yes,Catur lengkap + varian kasual
+Cat Cafe & Mancing Super,Mini-Game: Santai,should,yes,yes,Simulasi kafe & timing memancing
+Slot Engine (28 Tema Teridentifikasi),Mini-Game: Slot,must,yes,yes,Engine reel data-driven untuk semua 28 tema
+Real-Money IAP & Live Online Server,Out of Scope,skip,yes,skip,Diganti ekonomi simulasi lokal & AI/local MP
+Copyrighted Original Assets,Out of Scope,skip,yes,skip,Diganti 100% aset orisinal buatan sendiri
