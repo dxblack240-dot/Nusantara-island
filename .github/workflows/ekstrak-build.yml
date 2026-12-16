@@ -82,11 +82,24 @@ jobs:
           [ -d android ] || npx cap add android
           npx cap sync android
 
+      - name: Pakai mirror Maven (hindari error 429)
+        run: |
+          MIRROR='maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }'
+          find android node_modules/@capacitor -name '*.gradle' -type f -print0 \
+            | xargs -0 sed -i "s|mavenCentral()|$MIRROR|g"
+
       - name: Build APK
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          for i in 1 2 3; do
+            ./gradlew assembleDebug && exit 0
+            if [ "$i" -lt 3 ]; then
+              echo "Percobaan $i gagal, coba lagi dalam 60 detik..."
+              sleep 60
+            fi
+          done
+          exit 1
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
